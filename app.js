@@ -44,7 +44,7 @@ const LAYERS = {
   },
   emotion: {
     en: "Emotion shows up before language. By the time you have a thought about it, the body has already voted. Slow down enough to feel the vote — that's the part that's been hidden.",
-    zh: "情绪先于语言出现。你"想到它"的时候，身体已经投过票了。把速度放慢到能感受到那一票 —— 被藏起来的，正是这一层。"
+    zh: "情绪先于语言出现。你“想到它”的时候，身体已经投过票了。把速度放慢到能感受到那一票 —— 被藏起来的，正是这一层。"
   },
   motivation: {
     en: "Below feeling is direction: what pulls you toward, what pushes you away. The answers are uncomfortable, which is why most people don't look. The discomfort is the signal you're close.",
@@ -52,11 +52,11 @@ const LAYERS = {
   },
   belief: {
     en: "Beliefs are the bedrock the rest sits on. Most beliefs you hold most strongly were installed before you could vote on them. The freedom is in noticing they are <em>installed</em>, not eternal.",
-    zh: "信念是其他层级所站的基岩。你最坚定的那些信念，多半在你能"投票"之前就被安装好了。自由就在于看见它们是<em>被安装的</em>，而不是永恒的。"
+    zh: "信念是其他层级所站的基岩。你最坚定的那些信念，多半在你能“投票”之前就被安装好了。自由就在于看见它们是<em>被安装的</em>，而不是永恒的。"
   },
   identity: {
     en: "The story you take as 'who I am'. It feels like the truth, but it's actually a lens. The lens shapes what evidence you let in. Identity grows when you can hold the lens lightly enough to clean it.",
-    zh: "你当作"我是谁"的那个故事。它感觉像真相，其实是一面镜片。镜片决定你让哪些证据进来。当你能<em>轻轻地</em>拿着这面镜片，并把它擦一擦，身份就开始成长。"
+    zh: "你当作“我是谁”的那个故事。它感觉像真相，其实是一面镜片。镜片决定你让哪些证据进来。当你能<em>轻轻地</em>拿着这面镜片，并把它擦一擦，身份就开始成长。"
   }
 };
 
@@ -80,7 +80,7 @@ document.querySelectorAll("#awareness .layer").forEach(l => {
 const PROMPTS = [
   {
     en: "What is something true about you that you are pretending not to know?",
-    zh: "关于你自己，有什么"已经是真的"，但你在假装不知道？",
+    zh: "关于你自己，有什么“已经是真的”，但你在假装不知道？",
     tags_en: ["awareness", "honesty"], tags_zh: ["觉察", "诚实"]
   },
   {
@@ -90,7 +90,7 @@ const PROMPTS = [
   },
   {
     en: "If you removed the pressure to be productive today, what would you actually want to do?",
-    zh: "如果今天没有"必须有产出"的压力，你真正想做的是什么？",
+    zh: "如果今天没有“必须有产出”的压力，你真正想做的是什么？",
     tags_en: ["motivation"], tags_zh: ["动机"]
   },
   {
@@ -105,12 +105,12 @@ const PROMPTS = [
   },
   {
     en: "What would you do if you weren't trying to be someone you're not?",
-    zh: "如果你不再试图成为某个"不是你"的人，你会做什么？",
+    zh: "如果你不再试图成为某个“不是你”的人，你会做什么？",
     tags_en: ["identity"], tags_zh: ["身份"]
   },
   {
     en: "What are you afraid would happen if you actually rested?",
-    zh: "你害怕"如果真的休息了，会发生什么"？",
+    zh: "你害怕“如果真的休息了，会发生什么”？",
     tags_en: ["fear", "rest"], tags_zh: ["恐惧", "休息"]
   },
   {
@@ -120,12 +120,12 @@ const PROMPTS = [
   },
   {
     en: "If you wrote down what you actually believe — not what's safe to say — how different would it be?",
-    zh: "如果你写下你<em>真正</em>相信的东西，而不是"说出来安全"的那些，它会有多不同？",
+    zh: "如果你写下你<em>真正</em>相信的东西，而不是“说出来安全”的那些，它会有多不同？",
     tags_en: ["belief"], tags_zh: ["信念"]
   },
   {
     en: "What does your calendar say is most important to you? Does it match what you'd <em>say</em> is most important?",
-    zh: "你的日历显示什么对你最重要？这和你"嘴上说"最重要的事一致吗？",
+    zh: "你的日历显示什么对你最重要？这和你“嘴上说”最重要的事一致吗？",
     tags_en: ["alignment"], tags_zh: ["一致性"]
   },
   {
@@ -135,7 +135,7 @@ const PROMPTS = [
   },
   {
     en: "What kind of mistake have you been refusing to make for so long that not making it is now its own mistake?",
-    zh: "有什么错你拒绝了太久，以至于"不犯它"本身已经成了一个错？",
+    zh: "有什么错你拒绝了太久，以至于“不犯它”本身已经成了一个错？",
     tags_en: ["risk", "growth"], tags_zh: ["风险", "成长"]
   }
 ];
@@ -170,10 +170,10 @@ const COACH = {
       ],
       zh: [
         "<strong>卡住是信息，不是判决。</strong>系统在主动选择不动。几乎总有原因 —— 通常是三种之一。",
-        "<div class='quoted'>一：价值冲突 —— 朝任何方向移动，都会违背你在乎的某个东西。问题不在"动力"，而在两件重要的事不能同时赢。</div>",
+        "<div class='quoted'>一：价值冲突 —— 朝任何方向移动，都会违背你在乎的某个东西。问题不在“动力”，而在两件重要的事不能同时赢。</div>",
         "<div class='quoted'>二：未处理的代价 —— 向前走意味着承认某样东西已经结束（一段关系、一个身份、一条路）。身体在它被哀悼之前不会同意。</div>",
-        "<div class='quoted'>三：信息不足 —— 你其实还没有足够的信息去做好选择，"卡住"是诚实的。功课是收集，不是推。</div>",
-        "<strong>问题：</strong>如果我现在告诉你是这三种里的哪一种，你会"听到不惊讶"的，是哪一种？"
+        "<div class='quoted'>三：信息不足 —— 你其实还没有足够的信息去做好选择，“卡住”是诚实的。功课是收集，不是推。</div>",
+        "<strong>问题：</strong>如果我现在告诉你是这三种里的哪一种，你会“听到不惊讶”的，是哪一种？"
       ]
     }
   },
@@ -188,11 +188,11 @@ const COACH = {
         "<strong>You don't have to answer all three.</strong> Pick one, and write three sentences — not three paragraphs. Let the smallness of the answer be the answer for now."
       ],
       zh: [
-        "<strong>方向不是靠"我的人生目的是什么"找到的。</strong>这个问题太大、太干净。它是一个你"长成它"的问题，不是一个你"从它开始"的问题。",
+        "<strong>方向不是靠“我的人生目的是什么”找到的。</strong>这个问题太大、太干净。它是一个你“长成它”的问题，不是一个你“从它开始”的问题。",
         "<div class='quoted'>更好：在什么条件下我感觉最清醒 —— 我多久才在这些条件里？</div>",
-        "<div class='quoted'>更好：当我读陌生人的讣告时，谁的一生让我心里泛起一点"我认出来了"的疼？</div>",
+        "<div class='quoted'>更好：当我读陌生人的讣告时，谁的一生让我心里泛起一点“我认出来了”的疼？</div>",
         "<div class='quoted'>更好：如果钱不是问题，有什么工作我愿意免费做十年？</div>",
-        "<strong>你不必三个都答。</strong>挑一个，用三句话写下回答 —— 不是三段。让答案的"小"，先成为现在的答案。"
+        "<strong>你不必三个都答。</strong>挑一个，用三句话写下回答 —— 不是三段。让答案的“小”，先成为现在的答案。"
       ]
     }
   },
@@ -207,8 +207,8 @@ const COACH = {
         "<strong>Question:</strong> for the habit you're trying to keep, which of those three is currently weakest? Fix only that one this week. Not all three. One.</strong>"
       ],
       zh: [
-        "<strong>多数"习惯失败"的故事都叫错了名字。</strong>失败的不是习惯，是设计。下面三件事里几乎总有一件不到位：",
-        "<div class='quoted'>一个<em>明显的</em>线索，挂在你一天里已经存在的事上 —— 而不是含糊的"待会儿再做"。</div>",
+        "<strong>多数“习惯失败”的故事都叫错了名字。</strong>失败的不是习惯，是设计。下面三件事里几乎总有一件不到位：",
+        "<div class='quoted'>一个<em>明显的</em>线索，挂在你一天里已经存在的事上 —— 而不是含糊的“待会儿再做”。</div>",
         "<div class='quoted'>一个<em>足够小</em>的第一步，连你最糟糕那天的自己都会做。两分钟，不是三十分钟。</div>",
         "<div class='quoted'>一个<em>环境</em>，在那里正确的动作是阻力最小的路径，错误的动作反而需要摩擦。</div>",
         "<strong>问题：</strong>对你正想保持的那个习惯，这三个里现在最弱的是哪一个？这一周只修这一个 —— 不是三个，<em>一个</em>。"
@@ -224,9 +224,9 @@ const COACH = {
         "<strong>Reframe:</strong> the question isn't 'am I a fraud?' — that's the loop the feeling lives in. The question is: 'what would the kind of person I'm <em>becoming</em> do here?' Then do that, especially when it feels like impersonation. The first hour of <em>being</em> always feels like <em>pretending</em>."
       ],
       zh: [
-        "<strong>"骗子感"是关于你<em>地图</em>的信息，不是你<em>地形</em>的信息。</strong>它几乎总在能力比自我形象长得快的时候出现。新的你跑赢了你脑子里那张关于自己的画像。",
-        "<div class='quoted'>反证：列出三件你现在能轻松做的事，是三年前会让你害怕的。这份清单，是你的"地图"还没吸收的数据。</div>",
-        "<strong>换个问法：</strong>问题不是"我是不是骗子" —— 那是这感觉所住的回路。问题是："我正在<em>成为</em>的那种人，在这里会怎么做？" 然后就那样做，尤其是它感觉像"在装"的时候。"是"的第一个小时，几乎总是感觉像"装"。"
+        "<strong>“骗子感”是关于你<em>地图</em>的信息，不是你<em>地形</em>的信息。</strong>它几乎总在能力比自我形象长得快的时候出现。新的你跑赢了你脑子里那张关于自己的画像。",
+        "<div class='quoted'>反证：列出三件你现在能轻松做的事，是三年前会让你害怕的。这份清单，是你的“地图”还没吸收的数据。</div>",
+        "<strong>换个问法：</strong>问题不是“我是不是骗子” —— 那是这感觉所住的回路。问题是：“我正在<em>成为</em>的那种人，在这里会怎么做？” 然后就那样做，尤其是它感觉像“在装”的时候。“是”的第一个小时，几乎总是感觉像“装”。"
       ]
     }
   },
@@ -240,8 +240,8 @@ const COACH = {
         "<strong>Move smaller than you think you need to.</strong> Don't decide the whole shape of the new life this week. Take one step that's reversible, and pay attention to what changes inside you. Most of the data you need is downstream of the first step, not upstream."
       ],
       zh: [
-        "<strong>这个害怕是合理的。</strong>真正的改变里包含一次小小的死亡 —— 那个适配旧生活的"你"必须被允许结束。多数对改变的抗拒，不是关于未来，是关于那个结束。",
-        "<div class='quoted'>问："如果这件事真的变了，我会是谁？"再问："那个版本的我，让我害怕的是什么？"</div>",
+        "<strong>这个害怕是合理的。</strong>真正的改变里包含一次小小的死亡 —— 那个适配旧生活的“你”必须被允许结束。多数对改变的抗拒，不是关于未来，是关于那个结束。",
+        "<div class='quoted'>问：“如果这件事真的变了，我会是谁？”再问：“那个版本的我，让我害怕的是什么？”</div>",
         "<div class='quoted'>很多时候，害怕的不是失败 —— 是<em>成功</em>之后发现，原来旧的故事曾经在保护你不去面对某件事。</div>",
         "<strong>把第一步走得比你以为需要的还要小。</strong>不要这一周就决定新生活的整体形状。走一步可以撤回的，并注意你内在有什么变化。你需要的多数信息，<em>在第一步之后才出现</em>，而不是之前。"
       ]
@@ -305,7 +305,7 @@ function sendCustom() {
     setTimeout(() => {
       pushMsg("guide",
         "<p>I'd like to give you something more useful than a generic answer. Tell me one specific moment from this week — not a summary, an actual scene — where this showed up. <strong>Patterns hide in scenes, not summaries.</strong></p>",
-        "<p>我想给你一个比"通用回答"更有用的东西。给我这一周里一个<em>具体</em>的瞬间 —— 不是总结，是一个真实的场景 —— 这件事在哪里冒了出来。<strong>模式藏在场景里，而不是总结里。</strong></p>"
+        "<p>我想给你一个比“通用回答”更有用的东西。给我这一周里一个<em>具体</em>的瞬间 —— 不是总结，是一个真实的场景 —— 这件事在哪里冒了出来。<strong>模式藏在场景里，而不是总结里。</strong></p>"
       );
     }, 320);
   }
